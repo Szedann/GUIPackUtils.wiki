@@ -9,11 +9,13 @@
 }
 ```
 
-> What does the number mean?
+## Additional info
+
+### What does the number mean?
 
 the number is a hex color represented in a decimal form
 
-> How do I get that color
+### How do I get that color
 
 1. Get the hex color you want to convert
 2. go to https://www.rapidtables.com/convert/number/hex-to-decimal.html
